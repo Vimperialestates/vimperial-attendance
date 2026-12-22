@@ -1,5 +1,0 @@
-/*
-  Content-Security-Policy: default-src 'self'; script-src 'self' https://cdn.jsdelivr.net; style-src 'self'; connect-src 'self' https://*.supabase.co; img-src 'self' data:; frame-ancestors 'none'; base-uri 'self'; form-action 'self'
-  Permissions-Policy: geolocation=(self), camera=(), microphone=()
-  X-Content-Type-Options: nosniff
-  Referrer-Policy: strict-origin-when-cross-origin
